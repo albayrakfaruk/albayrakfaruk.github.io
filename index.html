@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Game support and privacy policies for Miso’s Mess and Mochi Chef by VeloraTech Systems.">
+<title>VeloraTech Systems · Games</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#193737;background:#f8f8ef;font:16px/1.5 system-ui,-apple-system,sans-serif}
+main{max-width:950px;padding:0 6% 36px;margin:auto}header,footer,.name,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding:28px 0;border-bottom:1px solid #ccdad3}header strong{font-size:18px;letter-spacing:-.5px}strong i{display:inline-block;width:20px;height:20px;background:#08a782;border-radius:50% 5% 50% 50%;transform:rotate(45deg);margin-right:9px;vertical-align:-3px}nav{gap:4px}button{cursor:pointer;font:inherit;background:none;border:0;color:inherit;border-radius:24px;padding:6px 11px}button[aria-pressed=true]{background:#183e38;color:#fff}
+h1{line-height:1.04;font-size:clamp(38px,5.6vw,62px);letter-spacing:-.055em;margin:56px 0 32px;max-width:730px}
+section{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+article{background:#c9f2e6;border-radius:27px;padding:28px;display:flex;flex-direction:column}article+article{background:#ffe1ce}
+img,svg{width:96px;height:96px;border-radius:24px;box-shadow:0 5px 0 #0001}h2{margin:20px 0;font-size:28px;letter-spacing:-1.1px}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
+article a{font-weight:650;display:flex;align-items:center;justify-content:space-between;text-decoration:none;padding:14px 0;border-top:1px solid #17473835;gap:8px}
+article a:after{content:'↗';font-size:20px}a:hover{text-decoration:underline}footer{font-size:14px;padding:28px 0;color:#375953}footer a{overflow-wrap:anywhere}a:focus-visible,button:focus-visible{outline:3px solid #1654cb;outline-offset:2px}
+@media(max-width:640px){main{padding-inline:5%}section{grid-template-columns:1fr}header{padding:18px 0}article{padding:22px}h1{margin:30px 0;font-size:36px}img,svg{width:75px;height:75px}}
+</style></head><body><main>
+<header><strong><i></i>VeloraTech Systems</strong><nav aria-label="Language"><button lang="en" aria-pressed="true">EN</button><button lang="tr">TR</button><button lang="ja">日本語</button></nav></header>
+<h1 data-t="0">Game support &amp; privacy</h1>
+<section><article><img alt="" src="misos-mess/icon.png"><h2>Miso’s Mess</h2>
+<a href="misos-mess/support/" data-t="1">Get support</a>
+<a href="misos-mess/privacy/" data-t="2" data-privacy>Privacy policy</a></article>
+<article><svg role="img" aria-label="Mochi" viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg"><rect width="96" height="96" rx="20" fill="#fff1cd"/><ellipse cx="48" cy="72" rx="37" ry="9" fill="#dfa584"/><g stroke="#6a3730" stroke-width="3.5" stroke-linejoin="round"><path d="M45 32Q21 21 16 41Q39 45 45 32Z" fill="#6ea365"/><path d="M15 60Q20 32 49 32Q79 32 82 59Q84 75 48 75Q12 75 15 60Z" fill="#ffafbe"/><path d="M43 28Q47 10 62 14Q70 25 53 36Z" fill="#df4754"/><path d="M56 14L51 7L62 10L71 6L69 17Z" fill="#488b52"/><path d="M42 57q6 10 13 0" fill="none" stroke-linecap="round"/></g><g fill="#572c2c"><circle cx="34" cy="53" r="3.6"/><circle cx="64" cy="53" r="3.6"/></g><path d="M24 48q5-8 13-9" stroke="#fff5ed" stroke-width="5" stroke-linecap="round" fill="none"/></svg><h2>Mochi Chef</h2>
+<a href="mochi-chef/privacy/" data-t="2">Privacy policy</a></article></section>
+<footer><span>VeloraTech Systems</span><a href="mailto:veloratechsystems@gmail.com">veloratechsystems@gmail.com</a></footer>
+</main><script>
+const labels={en:['Game support & privacy','Get support','Privacy policy'],tr:['Oyun desteği ve gizlilik','Destek al','Gizlilik politikası'],ja:['ゲームサポートとプライバシー','サポート','プライバシーポリシー']};
+function set(lang){document.documentElement.lang=lang;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=labels[lang][e.dataset.t]);document.querySelectorAll('button').forEach(e=>e.setAttribute('aria-pressed',e.lang===lang));document.querySelector('[data-privacy]').href='misos-mess/privacy/#'+lang;}
+document.querySelectorAll('button').forEach(e=>e.onclick=()=>set(e.lang));set(labels[navigator.language.slice(0,2)]?navigator.language.slice(0,2):'en')
+</script></body></html>
